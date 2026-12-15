@@ -6,6 +6,9 @@
 
 > **Why the commit history is short:** this was developed in a private repo and published here as a clean snapshot, with company names and data replaced by fictional stand-ins. The working history stayed private.
 
+![Run configuration: domains, contacts per company, role levels, score thresholds, message mode, vertical, email enrichment mode and pipeline options](docs/pipeline-config.png)
+*Configuring a run: target domains, seniority levels, ICP and profile-quality floors, email or LinkedIn output, and the enrichment mode with its cost per contact.*
+
 ---
 
 ## How it works
@@ -30,6 +33,9 @@
 - **Checkpointed:** long runs save progress per step and resume where they stopped.
 
 **Phase 3 - Write** (`phase3_messages/`): detects the company's vertical from the research, picks the 2-3 use cases most relevant to *this person's title* (a recruiting lead hears about driver recruiting, a sales leader about inbound quoting), and generates all four sequence steps in a single LLM call. Templates, tone rules, banned phrases and signatures are JSON, editable from the UI.
+
+![Template variables reference: use-case variables chosen per contact](docs/template-variables.png)
+*The in-app reference for template variables. `{use_cases_short}` and `{use_cases_long}` are filled per contact from their title and the company's vertical.*
 
 **App** (`backend_api/` + `frontend/`): FastAPI backend with a WebSocket stream of live pipeline logs, real-time cost tracking per phase, and a React UI for configuring runs, editing templates, and downloading each phase's CSV.
 
