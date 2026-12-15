@@ -4,7 +4,7 @@
 
 > **Example scenario:** *Waypoint*, a fictional AI voice-agent company selling into logistics (freight brokers, carriers, shippers). The vertical lives in config (`phase3_messages/use_case_config.py`, the templates), not in the pipeline.
 
-> **Why there's one commit:** this was developed in a private repo and published here as a clean snapshot, with company names and data replaced by fictional stand-ins. The working history stayed private.
+> **Why the commit history is short:** this was developed in a private repo and published here as a clean snapshot, with company names and data replaced by fictional stand-ins. The working history stayed private.
 
 ---
 
