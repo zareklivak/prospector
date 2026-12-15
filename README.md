@@ -2,7 +2,9 @@
 
 **Company domains in, ready-to-send personalized sequences out.** A three-phase AI prospecting pipeline with a web UI: it finds the right people at target accounts, enriches and verifies them, researches each company once, and writes a 4-step email or LinkedIn sequence per contact grounded in that research, with live logs and per-run cost tracking.
 
-> **Scenario:** built to prospect for *Waypoint*, a stand-in for an AI voice-agent company selling into logistics (freight brokers, carriers, shippers). The vertical lives in config (`phase3_messages/use_case_config.py`, the templates), not in the pipeline.
+> **Example scenario:** *Waypoint*, a fictional AI voice-agent company selling into logistics (freight brokers, carriers, shippers). The vertical lives in config (`phase3_messages/use_case_config.py`, the templates), not in the pipeline.
+
+> **Why there's one commit:** this was developed in a private repo and published here as a clean snapshot, with company names and data replaced by fictional stand-ins. The working history stayed private.
 
 ---
 
